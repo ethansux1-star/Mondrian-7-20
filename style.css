@@ -4,7 +4,36 @@
     grid-template-columns: auto auto auto auto;
     grid-gap: 10px;
     height: 650px;
+    text-align: center;
+    font-family: Montserrat, sans-serif;
 }
-.item{
+.box{
     color: white;
+}
+.box2{
+    grid-column: 1 / 3;
+}
+.box3{
+    grid-column: 1 / 3;
+}
+.box4{
+    grid-column: 1 / 3;
+}
+.box5{
+    grid-column: 1 / 3;
+}
+.box6{
+    grid-column: 1 / 3;
+}
+.box7{
+    grid-column: 1 / 3;
+}
+.box8{
+    grid-column: 1 / 3;
+}
+.box9{
+    grid-column: 1 / 3;
+}
+.box10{
+    grid-column: 1 / 3;
 }
